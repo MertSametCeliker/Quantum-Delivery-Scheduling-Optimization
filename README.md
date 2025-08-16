@@ -1,4 +1,3 @@
-Harika 🎉 O halde sana **GitHub için tam uyumlu, görselli ve süslenmiş bir `README.md`** hazırlayayım. Markdown formatına uygun, ikonlarla zenginleştirilmiş ve görseller ekleyebileceğin bölümler hazır olacak.
 
 ```markdown
 # Quantum Delivery Scheduling Optimization 🚚⚛️  
